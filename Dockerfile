@@ -1,3 +1,4 @@
 FROM python:3.11-slim
 WORKDIR /app
-CMD ["python3", "-c", "print('Hello from AWS CI/CD!')"]
+COPY app.py .
+CMD ["python3", "app.py"]
